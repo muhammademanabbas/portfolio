@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Muhammad Eman</title>
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Load Lucide Icons for aesthetic UI elements -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+</head>
+
+<body class="antialiased">
+
+    <!-- Header & Navigation (Visible only on screens >= 1024px) -->
+    <header class="sticky top-0 z-50 shadow-md backdrop-blur-md bg-opacity-80 transition duration-300"
+        style="background-color: rgba(var(--bg-primary-rgb, 255, 255, 255), 0.8);">
+        <!-- The entire content of the top header is hidden on screens smaller than lg -->
+        <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-10 flex justify-between items-center h-20 hidden lg:flex">
+            <!-- Top Name -->
+            <a href="#home" class="text-2xl font-extrabold tracking-tight hover-accent transition-colors duration-200">
+                Muhammad Eman
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover-accent">About</a>
+                <a href="#resume" class="hover-accent">Resume</a>
+                <a href="#portfolio" class="hover-accent">Projects</a>
+                <a href="#contact" class="hover-accent">Contact</a>
+            </nav>
+
+            <!-- Theme Toggle (Only on Desktop) -->
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle"
+                    class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors duration-200"
+                    aria-label="Toggle Theme">
+                    <i data-lucide="sun" id="sun-icon" class="h-6 w-6 text-gray-700 dark:text-black"></i>
+                    <i data-lucide="moon" id="moon-icon" class="h-6 w-6 text-gray-700 dark:text-white hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container (Added extra padding-bottom for the fixed bottom nav) -->
+    <main class="max-w-6xl mx-auto pt-10 pb-28 lg:pb-20">
+
+        <!-- HERO SECTION (Top Name & Personal Detail) -->
+        <section id="home" class="py-20 px-6 sm:px-8 lg:px-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Hello 👋, I'm <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500">Muhammad
+                    Eman</span>.
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto"
+                style="color: var(--text-secondary);">
+                A passionate Full Stack Developer specializing in MERN and innovative problem-solving.
+            </p>
+            <div class="mt-8">
+                <a href="#contact"
+                    class="inline-block px-8 py-3 bg-yellow-500 text-white font-semibold rounded-lg shadow-lg hover:bg-yellow-600 transition duration-300 transform hover:scale-105">
+                    Let's Connect
+                </a>
+            </div>
+        </section>
+
+        <div class="border-t border-gray-200 dark:border-gray-800 mx-6 sm:mx-8 lg:mx-10 my-10"></div>
+
+        <!-- BIOGRAPHY / ABOUT SECTION -->
+        <section id="about" class="py-16 px-6 sm:px-8 lg:px-10">
+            <!-- Heading changed to text-2xl (24px) -->
+            <h2 class="text-2xl font-bold mb-8 text-center border-b-2 border-yellow-500 pb-2 inline-block">About</h2>
+            <div class="grid md:grid-cols-3 gap-12 items-start">
+                <!-- Paragraph size adjusted from text-lg (18px) to text-base (16px) -->
+                <div class="md:col-span-2 space-y-6 text-base" style="color: var(--text-secondary);">
+                    <p>I'm a Full-Stack Developer specializing in the MERN stack (MongoDB, Express.js, React, Node.js),
+                        passionate about crafting fast, responsive, and visually stunning web applications. I thrive on
+                        turning complex ideas into simple, intuitive, and engaging digital experiences.</p>
+                    <p>My job is to build websites and web apps that are functional, user-friendly, and aesthetically
+                        striking. I combine clean code with thoughtful design to ensure your product not only works
+                        flawlessly but also captivates your audience. Every project gets a personal touch—whether it’s a
+                        smooth animation, a seamless interaction, or a pixel-perfect layout—so your brand stands out.
+                    </p>
+                    <p>Tech I Work With: React.js · Express.js · JavaScript · Node.js · MongoDB · HTML · CSS ·
+                        TailwindCSS · Figma</p>
+                </div>
+                <div class="md:col-span-1 p-6 portfolio-card text-center">
+                    <h3 class="text-xl font-semibold mb-3">Quick Facts</h3>
+                    <ul class="space-y-2 text-left text-sm font-medium" style="color: var(--text-secondary);">
+                        <li><i data-lucide="map-pin" class="inline-block w-4 h-4 mr-2"></i> Based in: Sahiwal, Pakistan
+                        </li>
+                        <li><i data-lucide="briefcase" class="inline-block w-4 h-4 mr-2"></i> Role: Fullstack Web
+                            Developer</li>
+                        <li><i data-lucide="sparkles" class="inline-block w-4 h-4 mr-2"></i> Specialty: MERN Stack</li>
+                        <li><i data-lucide="users" class="inline-block w-4 h-4 mr-2"></i> Collaboration: Strong team
+                            player</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="border-t border-gray-200 dark:border-gray-800 mx-6 sm:mx-8 lg:mx-10 my-10"></div>
+
+        <!-- RESUME SECTION (Education, Experience, Skills) -->
+        <section id="resume" class="py-16 px-6 sm:px-8 lg:px-10">
+            <!-- Heading changed to text-2xl (24px) -->
+            <h2 class="text-2xl font-bold mb-12 text-center border-b-2 border-yellow-500 pb-2 inline-block">My Resume
+            </h2>
+
+            <!-- Education -->
+            <h3 class="text-xl font-semibold mb-6 mt-12">Education</h3>
+            <div class="space-y-8">
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <p class="text-lg font-bold">Bachelor of Science in Computer Science - BSCS</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">University of Sahiwal,
+                        Pakistan | 2021-2025</p>
+                </div>
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <p class="text-lg font-bold">Higher Secondary School Certificate (HSSC) - Intermediate</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">Punjab College For Boys
+                        Sahiwal, Pakistan | 2019-2021</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">Completed Intermediate in
+                        Computer Science at Punjab College for Boys Sahiwal.</p>
+                </div>
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <p class="text-lg font-bold">Secondary School Certificate (SSC) - Matriculation</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">Lasani Public H/S
+                        (Boys),T.B.Z. Colony, Sahiwal, Pakistan | 2017-2019</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">Completed Matriculation in
+                        the Science Group, with a focus on Computer Science.</p>
+                </div>
+            </div>
+            <!-- Experience -->
+            <h3 class="text-xl font-semibold mb-6 mt-10">Work</h3>
+            <div class="space-y-8">
+                <!-- Job 1 -->
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <p class="text-lg font-bold">Frontend Web Developer</p>
+                    <p class="font-medium text-base" style="color: var(--text-secondary);">Freelance | 2024 -
+                        Present</p>
+                    <ul class="list-disc list-inside mt-2 text-sm space-y-1" style="color: var(--text-secondary);">
+                        <li>Developed responsive and dynamic (UI) using modern HTML5, CSS3, and core JavaScript.</li>
+                        <li>Utilized modern frameworks like React.js, Tailwind CSS, and Bootstrap to build scalable,
+                            component-based
+                            applications.</li>
+                        <li>Successfully delivered 18+ web projects for diverse international clients, consistently
+                            meeting project
+                            deadlines.
+                        </li>
+                        <li>Identify and resolved critical bugs, implementing features that improved web performance
+                            (15% faster load
+                            times).
+                        </li>
+                        <li>Authored clean, well-documented code that strictly adhered to industry best practices and
+                            quality standards.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <h3 class="text-xl font-semibold mb-6 mt-12">My Skills</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Skill 1 -->
+                <div class="portfolio-card p-4 text-center">
+                    <i data-lucide="code" class="inline-block w-6 h-6 mb-2 text-yellow-500"></i>
+                    <p class="font-semibold">Frontend</p>
+                    <p class="text-sm" style="color: var(--text-secondary);">React, Tailwind CSS, Bootstrap, JavaScript
+                        (ES6+)
+                    </p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="portfolio-card p-4 text-center">
+                    <i data-lucide="database" class="inline-block w-6 h-6 mb-2 text-yellow-500"></i>
+                    <p class="font-semibold">Backend</p>
+                    <p class="text-sm" style="color: var(--text-secondary);">Node.js, Python, Express.js, MongoDB</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="portfolio-card p-4 text-center">
+                    <i data-lucide="git-branch" class="inline-block w-6 h-6 mb-2 text-yellow-500"></i>
+                    <p class="font-semibold">Version Control</p>
+                    <p class="text-sm" style="color: var(--text-secondary);">Git, GitHub</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="portfolio-card p-4 text-center">
+                    <i data-lucide="file-text" class="inline-block w-6 h-6 mb-2 text-yellow-500"></i>
+                    <p class="font-semibold">Tools</p>
+                    <p class="text-sm" style="color: var(--text-secondary);">Figma, VS Code, Postman, Canva, Adobe</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="border-t border-gray-200 dark:border-gray-800 mx-6 sm:mx-8 lg:mx-10 my-10"></div>
+
+        <!-- PORTFOLIO PROJECTS SECTION -->
+        <section id="portfolio" class="py-16 px-6 sm:px-8 lg:px-10">
+            <h2 class="text-2xl font-bold mb-12 text-center border-b-2 border-yellow-500 pb-2 inline-block">Portfolio &
+                Projects</h2>
+
+            <div class="space-y-12">
+
+                <div class="flex flex-col sm:flex-row gap-6 p-4 rounded-xl portfolio-project items-start">
+
+                    <div class="sm:w-1/4 w-full flex-shrink-0">
+                        <img class="w-full h-auto rounded-lg cursor-pointer border "
+                        loading="lazy"
+                            src="./images/projects/project-1.png" alt="CNN based Potato Diseases Classification Image">
+                    </div>
+
+                    <div class="sm:w-3/4 w-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-1 underline">
+                            AI-Powered CNN based Potato Diseases Classification Using Deep Learning
+                        </h3>
+                        <p class=" mb-2 ">
+                            This full-fledged, AI-powered platform provides secure user authentication and history
+                            management, utilizing a Convolutional Neural Network (<span class="underline">CNN</span>)
+                            for accurate disease classification alongside an integrated, conversational chatbot for a
+                            personalized user experience.
+                        </p>
+
+                        <p class="text-sm italic" style="color: var(--text-secondary);">
+                            Keywords: AI, Deep Learning, Computer vision, Image Processing, CNN, MERN Stack, Web Dev
+                        </p>
+
+                        <div class="mt-4 flex space-x-4 text-sm font-semibold">
+                            <a href="https://potato-disease-classification-front.vercel.app/"
+                                class="hover:scale-105 transition-colors flex items-center">
+                                View Project
+                                <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                            <a href="https://github.com/muhammademanabbas/potato-disease-classification-model-apis"
+                                class="hover:scale-105 transition-colors flex items-center">
+                                <i data-lucide="github" class="w-4 h-4 mr-1"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-6 p-4 rounded-xl portfolio-project items-start">
+
+                    <div class="sm:w-1/4 w-full flex-shrink-0">
+                        <img class="w-full h-auto rounded-lg cursor-pointer border "
+                        loading="lazy"
+                            src="./images/projects/project-2.png" alt="CNN based Potato Diseases Classification Image">
+                    </div>
+
+                    <div class="sm:w-3/4 w-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-1 underline">
+                            FiveM Frontend UI: Tab-Based Interface for Secure Item and Player Rewards Redemption
+                        </h3>
+                        <p class=" mb-2 ">
+                            This project A modular, client-side FiveM frontend built with HTML, CSS, and JavaScript,
+                            featuring a dynamic tab navigation system for seamless player item redemption and claim
+                            management.
+                        </p>
+
+                        <p class="text-sm italic" style="color: var(--text-secondary);">
+                            Keywords: HTML5, CSS3, JavaScript, Web Development
+                        </p>
+
+                        <div class="mt-4 flex space-x-4 text-sm font-semibold">
+                            <a href="https://muhammademanabbas.github.io/Fivem.Game.Server/"
+                                class="hover:scale-105 transition-colors flex items-center">
+                                View Project
+                                <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-6 p-4 rounded-xl portfolio-project items-start">
+
+                    <div class="sm:w-1/4 w-full flex-shrink-0">
+                        <img class="w-full h-auto rounded-lg cursor-pointer border "
+                        loading="lazy"
+                            src="./images/projects/project-3.png" alt="CNN based Potato Diseases Classification Image">
+                    </div>
+
+                    <div class="sm:w-3/4 w-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-1 underline">
+                            A Robust, Free Watch Redemption Portal Utilizing a Pure JavaScript Frontend for Real-Time
+                            Code Validation
+                        </h3>
+                        <p class=" mb-2 ">
+                            This project A robust, pure JavaScript frontend solution for a dynamic product redemption
+                            portal, engineered for high-performance, real-time code validation.
+                        </p>
+
+                        <p class="text-sm italic" style="color: var(--text-secondary);">
+                            Keywords: HTML5, CSS3, JavaScript, Web Development
+                        </p>
+
+                        <div class="mt-4 flex space-x-4 text-sm font-semibold">
+                            <a href="https://muhammademanabbas.github.io/free-watch/"
+                                class="hover:scale-105 transition-colors flex items-center">
+                                View Project
+                                <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="border-t border-gray-200 dark:border-gray-800 mx-6 sm:mx-8 lg:mx-10 my-10"></div>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="py-16 px-6 sm:px-8 lg:px-10">
+            <!-- Heading changed to text-2xl (24px) -->
+            <h2 class="text-2xl font-bold mb-12 text-center border-b-2 border-yellow-500 pb-2 inline-block">Get In Touch
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <!-- Contact Form (Simple Placeholder) -->
+                <!-- <div class="space-y-4">
+                    <p class="text-base" style="color: var(--text-secondary);">I'm available for new projects and
+                        exciting opportunities. Send me a message!</p>
+                    <form
+                        onsubmit="event.preventDefault(); showMockAlert('Form submitted successfully! (This is a mock submission)');"
+                        class="space-y-4">
+                        <input type="text" placeholder="Your Name" required
+                            class="w-full p-3 rounded-lg border-2 dark:border-gray-700 focus:border-yellow-500 outline-none text-base"
+                            style="background-color: var(--card-bg); color: var(--text-primary);">
+                        <input type="email" placeholder="Your Email" required
+                            class="w-full p-3 rounded-lg border-2 dark:border-gray-700 focus:border-yellow-500 outline-none text-base"
+                            style="background-color: var(--card-bg); color: var(--text-primary);">
+                        <textarea placeholder="Your Message" rows="5" required
+                            class="w-full p-3 rounded-lg border-2 dark:border-gray-700 focus:border-yellow-500 outline-none text-base"
+                            style="background-color: var(--card-bg); color: var(--text-primary);"></textarea>
+                        <button type="submit"
+                            class="w-full px-6 py-3 bg-yellow-500 text-white font-semibold rounded-lg shadow-md hover:bg-yellow-600 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div> -->
+
+                <div class="map space-y-4 rounded border-lg rounded-xl border border-gray-400 overflow-hidden"
+                    data-mapbox>
+                    <iframe class="w-full h-full border-none"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.312485712648!2d73.08693937496452!3d30.68148287460901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3922b7fc5f65c751%3A0xb5f17e730625a55!2zVW5pdmVyc2l0eSBvZiBTYWhpd2FsINis2KfZhdi524Eg2LPYp9uB24zZiNin2YQ!5e0!3m2!1sen!2s!4v1752304673068!5m2!1sen!2s"
+                        width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </figure>
+                </div>
+                <!-- Location & Details -->
+                <div class="space-y-8 p-6 portfolio-card">
+                    <h3 class="text-xl font-semibold mb-4">Contact Details</h3>
+
+                    <div>
+                        <p class="font-bold flex items-center mb-1">
+                            <i data-lucide="mail" class="w-5 h-5 mr-2 text-yellow-500"></i> Email
+                        </p>
+                        <p class="hover-accent text-sm" style="color: var(--text-secondary);">
+                            muhammademan.tech@gmail.com</p>
+                    </div>
+
+                    <div>
+                        <p class="font-bold flex items-center mb-1">
+                            <i data-lucide="phone" class="w-5 h-5 mr-2 text-yellow-500"></i> Phone
+                        </p>
+                        <p class="hover-accent text-sm" style="color: var(--text-secondary);">+92 (336) 8016826</p>
+                    </div>
+
+                    <div>
+                        <p class="font-bold flex items-center mb-1">
+                            <i data-lucide="map-pin" class="w-5 h-5 mr-2 text-yellow-500"></i> Location
+                        </p>
+                        <p class="text-sm" style="color: var(--text-secondary);">Sahiwal, Punjab, Pakistan
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOTTOM FIXED NAVIGATION BAR (Visible only on screens < 1024px) -->
+    <nav id="bottom-nav"
+        class="fixed bottom-0 left-0 w-full lg:hidden z-50 shadow-2xl backdrop-blur-md border-t border-gray-200 dark:border-gray-700"
+        style="background-color: rgba(var(--bg-primary-rgb, 255, 255, 255), 0.9);">
+        <div class="flex justify-around items-center h-16 max-w-xl mx-auto">
+
+            <!-- Nav Item 1: About -->
+            <a href="#about"
+                class="flex flex-col items-center justify-center text-xs font-medium w-1/5 pt-1 pb-1.5 hover-accent transition-colors duration-200">
+                <i data-lucide="user" class="w-5 h-5 mb-0.5"></i>
+                <span>About</span>
+            </a>
+
+            <!-- Nav Item 2: Resume -->
+            <a href="#resume"
+                class="flex flex-col items-center justify-center text-xs font-medium w-1/5 pt-1 pb-1.5 hover-accent transition-colors duration-200">
+                <i data-lucide="file-text" class="w-5 h-5 mb-0.5"></i>
+                <span>Resume</span>
+            </a>
+
+            <!-- Nav Item 3: Projects -->
+            <a href="#portfolio"
+                class="flex flex-col items-center justify-center text-xs font-medium w-1/5 pt-1 pb-1.5 hover-accent transition-colors duration-200">
+                <i data-lucide="grid" class="w-5 h-5 mb-0.5"></i>
+                <span>Projects</span>
+            </a>
+
+            <!-- Nav Item 4: Contact -->
+            <a href="#contact"
+                class="flex flex-col items-center justify-center text-xs font-medium w-1/5 pt-1 pb-1.5 hover-accent transition-colors duration-200">
+                <i data-lucide="send" class="w-5 h-5 mb-0.5"></i>
+                <span>Contact</span>
+            </a>
+
+            <!-- Theme Toggle integrated into the bottom bar -->
+            <button id="mobile-theme-toggle"
+                class="flex flex-col items-center justify-center text-xs font-medium w-1/5 pt-1 pb-1.5 hover-accent transition-colors duration-200"
+                aria-label="Toggle Theme">
+                <i data-lucide="sun" id="mobile-sun-icon" class="w-5 h-5 mb-0.5 text-gray-700 dark:text-black"></i>
+                <i data-lucide="moon" id="mobile-moon-icon"
+                    class="w-5 h-5 mb-0.5 text-gray-700 dark:text-white hidden"></i>
+                <span>Theme</span>
+            </button>
+        </div>
+    </nav>
+
+
+    <!-- Footer -->
+    <!-- MODIFICATION: Added responsive padding (pb-24) for mobile screens (to clear the fixed bottom nav) and reset it (lg:pb-8) for desktop. -->
+    <footer class="text-center pt-8 pb-24 lg:pb-8 border-t border-gray-200 dark:border-gray-800 backdrop-blur-lg"
+        style="color: var(--text-secondary);">
+        <!-- Removed the mb-10 class here since the necessary padding is now on the footer element itself. -->
+        <div class="flex justify-center space-x-4 mb-2">
+            <a href="https://github.com/muhammademanabbas" class="hover-accent"><i data-lucide="github"
+                    class="w-5 h-5"></i></a>
+            <a href="https://www.linkedin.com/in/muhammademanabbas/" class="hover-accent"><i data-lucide="linkedin"
+                    class="w-5 h-5"></i></a>
+
+            <a href="mailto:muhammademan.tech@gmail.com" class="hover-accent"><i data-lucide="mail"
+                    class="w-5 h-5"></i></a>
+        </div>
+        <p>&copy; <span id="current-year"></span> All rights reserved.</p>
+    </footer>
+
+    <!-- Mock Alert/Message Box for Form Submission -->
+    <div id="mock-alert" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-[100]">
+        <div class="bg-white dark:bg-gray-900 p-6 rounded-lg shadow-2xl max-w-sm w-full text-center transform transition-all duration-300 scale-95"
+            style="color: var(--text-primary);">
+            <p id="mock-alert-message" class="mb-4 text-base font-semibold"></p>
+            <button
+                onclick="document.getElementById('mock-alert').classList.add('hidden'); document.getElementById('mock-alert').classList.remove('flex');"
+                class="px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition">Close</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
