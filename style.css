@@ -59,6 +59,10 @@ h3 {
   color: var(--text-primary);
 }
 
+.secondary-color{
+  color: var(--text-secondary);
+}
+
 /* Custom Hover Effect */
 .hover-accent:hover {
   color: var(--accent-hover);
