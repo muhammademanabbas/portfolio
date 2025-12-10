@@ -20,6 +20,8 @@ html:not(.dark) .map iframe {
   filter: grayscale(1) invert(1) !important; 
 }
 
+
+
 ::selection {
   background-color: #eab308;
   color: #000000;
@@ -90,6 +92,48 @@ h3 {
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
     0 4px 6px -2px rgba(0, 0, 0, 0.05);
   border: 1px solid gray;
+}
+
+/* We include the icon setup and base styling */
+.slow-bounce-icon {
+  /* Using a generic circle or block for illustration if the Lucide icon font isn't loaded */
+  display: inline-block;
+  /* --- The Animation Definition --- */
+  
+  /* 1. Apply the animation */
+  animation-name: custom-slow-bounce;
+  /* 2. Set the duration to 3 seconds (slow) */
+  animation-duration: 5s; 
+  /* 3. Keep it going forever */
+  animation-iteration-count: infinite; 
+  /* 4. Use a specific easing for a natural bounce feel */
+  animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+}
+
+/* --- The @keyframes Definition --- */
+/* This defines *how* the icon moves */
+@keyframes custom-slow-bounce {
+  0% {
+    transform: translateY(0); /* Start at the base level */
+  }
+  
+  25% {
+    transform: translateY(-15px); /* Move 25px up (the bounce height) */
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+  
+  50% {
+    transform: translateY(0); /* Return to base */
+  }
+  
+  75% {
+    transform: translateY(-10px); /* A smaller, secondary bounce */
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+
+  100% {
+    transform: translateY(0); /* End back at the base */
+  }
 }
 
 /* Utility for smooth scrolling */

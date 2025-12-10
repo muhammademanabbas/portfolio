@@ -1,11 +1,3 @@
-// Mock Alert Function (Replaces alert() and confirm())
-function showMockAlert(message) {
-  const mockAlert = document.getElementById("mock-alert");
-  document.getElementById("mock-alert-message").textContent = message;
-  mockAlert.classList.add("flex");
-  mockAlert.classList.remove("hidden");
-}
-
 // Initialize Lucide Icons
 lucide.createIcons();
 
